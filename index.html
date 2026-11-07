@@ -15,8 +15,8 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
   <title>SoEasy DICOM Viewer</title>
-  <script type="module" crossorigin src="./assets/index-Bn7DTy-d.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D35f-8jW.css">
+  <script type="module" crossorigin src="./assets/index-FEEA2lV9.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BOcYtX8j.css">
 </head>
 <body>
   <header id="bar">
@@ -83,7 +83,7 @@
       </div>
       <div id="seg" hidden>
         <div class="seg-head">
-          <span id="seg-dot"></span><b id="seg-name"></b><span id="seg-ml"></span>
+          <input id="seg-color" type="color" title="Colour of this segment" aria-label="Segment colour"><b id="seg-name"></b><span id="seg-ml"></span>
           <span class="seg-gap"></span>
           <button id="seg-hide" class="chip">Hide</button>
           <button id="seg-del" class="chip">Delete</button>
@@ -127,6 +127,6 @@
   <dialog id="collage"></dialog>
   <input id="pick-files" type="file" multiple hidden />
   <input id="pick-folder" type="file" multiple webkitdirectory hidden />
-  <input id="pick-preset" type="file" accept=".json,application/json" hidden />
+  <input id="pick-preset" type="file" accept=".json,application/json" hidden />
 </body>
 </html>
