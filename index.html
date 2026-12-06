@@ -15,12 +15,12 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
   <title>SoEasy DICOM Viewer</title>
-  <script type="module" crossorigin src="./assets/index-FEEA2lV9.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BOcYtX8j.css">
+  <script type="module" crossorigin src="./assets/index-DV_Pxz-k.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CSAAFD_W.css">
 </head>
 <body>
   <header id="bar">
-    <div class="brand"><img src="./icons/icon-192.png" alt="" width="26" height="26" /><span>SoEasy</span></div>
+    <div class="brand"><img src="./icons/icon-192.png" alt="" width="26" height="26" /><span>SoEasy</span><small id="brand-version"></small></div>
     <div id="tools" class="tools"></div>
   </header>
   <div id="main">
@@ -102,6 +102,7 @@
         </div>
         <p class="hint">Desktop: you can also drop files or folders here.</p>
         <p class="disclaimer">Personal visualisation aid — not a certified diagnostic device.</p>
+        <p class="version" id="w-version"></p>
       </div>
       <div id="progress" hidden><div class="bar"><div></div></div><span></span></div>
     </section>
@@ -125,6 +126,7 @@
   <div id="toast" hidden></div>
   <dialog id="about"></dialog>
   <dialog id="collage"></dialog>
+  <dialog id="video"></dialog>
   <input id="pick-files" type="file" multiple hidden />
   <input id="pick-folder" type="file" multiple webkitdirectory hidden />
   <input id="pick-preset" type="file" accept=".json,application/json" hidden />
